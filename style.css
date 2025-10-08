@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&display=swap');
+
+* {
+    background-color: black;
+}
+
+.heading {
+    text-align: center;
+    color: white;
+    font-family: Acme;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 70px;
+    line-height: 90px;
+    margin-top: 270px;
+}
+
+.color {
+    background: linear-gradient(purple, pink);
+    color: transparent;
+    -webkit-background-clip: text;
+
+}
